@@ -13,13 +13,19 @@ for folder in ("assets", "media/audio", "media/backgrounds", "spectra"):
             files.append(path)
 files.append(ROOT / "sample-spectrum.js")
 
+
+def published_bytes(path: Path) -> bytes:
+    data = path.read_bytes()
+    # Git normalizes the generated JavaScript files to LF when publishing.
+    return data.replace(b"\r\n", b"\n") if path.suffix == ".js" else data
+
 manifest = {
     "version": 1,
     "files": [
         {
             "path": path.relative_to(ROOT).as_posix(),
-            "bytes": path.stat().st_size,
-            "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            "bytes": len(published_bytes(path)),
+            "sha256": hashlib.sha256(published_bytes(path)).hexdigest(),
         }
         for path in sorted(files, key=lambda path: path.relative_to(ROOT).as_posix())
     ],
