@@ -1007,19 +1007,9 @@
       "sha256": "b2d31fd99271aff0da98b5bbacb0dce73e83490214a6ca7fccacbf8b73e6f07a"
     },
     {
-      "path": "media/backgrounds/gui/music_room/lofirin.png",
-      "bytes": 1639672,
-      "sha256": "90be871b390d46d620e31ab3123a6d7626df6a284c27339154ab40f8de106f39"
-    },
-    {
       "path": "media/backgrounds/images/BGs/clearnightsky.avif",
       "bytes": 267273,
       "sha256": "92e6aae9fdced79b5eb1e26c7e223daf212cb65a67cb71aa0d635ce90c62cacc"
-    },
-    {
-      "path": "media/backgrounds/images/BGs/clearnightsky.webp",
-      "bytes": 525934,
-      "sha256": "b5f1eb64a2dc06714417519a58b6c42d446e16ed3d2db0853fd702b6a71292e8"
     },
     {
       "path": "media/backgrounds/images/BGs/dorm.avif",
@@ -1027,19 +1017,9 @@
       "sha256": "d3ca34b03c669ed680e1d0061ce913612beae68c8fbd77b361c6a3e08d102240"
     },
     {
-      "path": "media/backgrounds/images/BGs/dorm.webp",
-      "bytes": 195552,
-      "sha256": "ec7824fc6e5d88374c43a340604daef92a3d7faf0f82ed1876a137873e6c5ba9"
-    },
-    {
       "path": "media/backgrounds/images/BGs/shrine_noon.avif",
       "bytes": 194901,
       "sha256": "910f967004e63af723004534a11b34cae0563b9327b09440679902eb0183f6af"
-    },
-    {
-      "path": "media/backgrounds/images/BGs/shrine_noon.png",
-      "bytes": 387016,
-      "sha256": "1b0c59c84a2af7ee2637a729c10b78ab7b80d748fac3548634f39f59925c35da"
     },
     {
       "path": "media/backgrounds/images/BGs/sky.avif",
@@ -1047,19 +1027,9 @@
       "sha256": "11fc6745af0d1c461751df8de8e55518b798cdddad45501b5fa8fc29609cc053"
     },
     {
-      "path": "media/backgrounds/images/BGs/sky.png",
-      "bytes": 110140,
-      "sha256": "3ab4a2902f5521246caa290140794e1de299409f727e76a673e52bd0593ced64"
-    },
-    {
       "path": "media/backgrounds/images/Events/amiani10.avif",
       "bytes": 382490,
       "sha256": "dc406c13be945f30b0c959954f3276ea4b6ef34fa0b705dd15186269e95f9e06"
-    },
-    {
-      "path": "media/backgrounds/images/Events/amiani10.webp",
-      "bytes": 666126,
-      "sha256": "475ed7c92d6819abd346b661f95ac10a771793d12967ad4f2e723369254a83c3"
     },
     {
       "path": "media/backgrounds/images/Events/amisauna1.avif",
@@ -1067,19 +1037,9 @@
       "sha256": "871b8c34a0c0067e5ff684cd3e8f58f5277cfe67f78fe685d122e56ad0b2c53f"
     },
     {
-      "path": "media/backgrounds/images/Events/amisauna1.webp",
-      "bytes": 302382,
-      "sha256": "fe0ecf6e82655ab17b16bade8404b9ae6f10a13ef35b72611f13782171699680"
-    },
-    {
       "path": "media/backgrounds/images/Events/amispringmaidgen.avif",
       "bytes": 65731,
       "sha256": "f778298db941368362138bdd89d6eb85ff535f91d27ec05f20f6d719af68ff7e"
-    },
-    {
-      "path": "media/backgrounds/images/Events/amispringmaidgen.webp",
-      "bytes": 239000,
-      "sha256": "8d53befe3432424df253fb588cf00a2aad7a1ab82282d4cff353d65af2a9d254"
     },
     {
       "path": "media/backgrounds/images/Events/ayaneandthetent20.avif",
@@ -1087,19 +1047,9 @@
       "sha256": "6ac66e10a8560514a8e138aa9e9c4def9dc45925c49d1ea2f66d956140ecca3d"
     },
     {
-      "path": "media/backgrounds/images/Events/ayaneandthetent20.webp",
-      "bytes": 148888,
-      "sha256": "fe753f8e4957c2daee62176d2a8277b52ef9aa41ff5f08519a32660df7d25d7f"
-    },
-    {
       "path": "media/backgrounds/images/Events/ayanecancrytoo1.avif",
       "bytes": 38794,
       "sha256": "1a4f97a11bee18e4d189431f76160cb4b6884eece37100f47c68e7b516a48f8e"
-    },
-    {
-      "path": "media/backgrounds/images/Events/ayanecancrytoo1.webp",
-      "bytes": 118518,
-      "sha256": "0a631b50a02a910fdfd55380525e37d885ba4bea0ce2a55ae8040ecb8725e099"
     },
     {
       "path": "media/backgrounds/images/Events/ayanenoongen2.avif",
@@ -1107,19 +1057,9 @@
       "sha256": "c8d74f0ab364b0e5c2506a8e97a7b1227c52548395c01c6cbceddd19d2a6359c"
     },
     {
-      "path": "media/backgrounds/images/Events/ayanenoongen2.webp",
-      "bytes": 184928,
-      "sha256": "8ad36a09d534a8a295761d36aa1f2e138887ee40ff09366ab0f0434281124ede"
-    },
-    {
       "path": "media/backgrounds/images/Events/back2class7.avif",
       "bytes": 68395,
       "sha256": "3e2b1f3760dee51ead2ef76078c35ac1bf9c853168b3e3d2b1c6efe98e264b32"
-    },
-    {
-      "path": "media/backgrounds/images/Events/back2class7.webp",
-      "bytes": 234446,
-      "sha256": "bf79da2f10034b863f8c904726481ec078ea35dcdc3e750d4a35513b279c85e3"
     },
     {
       "path": "media/backgrounds/images/Events/battletwo5.avif",
@@ -1127,19 +1067,9 @@
       "sha256": "8c4912865f292c1659378b5eecfd020c262bf0a9dfdb4bf57d15939c1cf43322"
     },
     {
-      "path": "media/backgrounds/images/Events/battletwo5.webp",
-      "bytes": 291968,
-      "sha256": "202cfc4f6e80983ba229f68e3e55fb0becb1d3e9313cf628489f6f3e44748d8c"
-    },
-    {
       "path": "media/backgrounds/images/Events/beachmasintro23.avif",
       "bytes": 54543,
       "sha256": "44efa263232a2778888ce48fbe2cd07a4285d6fab712d3f6f270fcdd8a918d84"
-    },
-    {
-      "path": "media/backgrounds/images/Events/beachmasintro23.webp",
-      "bytes": 149012,
-      "sha256": "e8d9a22d575bd6222b680602b1f215457804b32eba1943e1bc2f6f79fe569496"
     },
     {
       "path": "media/backgrounds/images/Events/beachvactwo1.avif",
@@ -1147,19 +1077,9 @@
       "sha256": "de4931bbfd73fec667481a5b1930330e25db4df36a443e80ef07238a66f3688b"
     },
     {
-      "path": "media/backgrounds/images/Events/beachvactwo1.webp",
-      "bytes": 190394,
-      "sha256": "7c7cae9093a46dc9eb741fbbfca9cbbc926978e80dd660d2c49c84b9e8a0b099"
-    },
-    {
       "path": "media/backgrounds/images/Events/callous11.avif",
       "bytes": 30697,
       "sha256": "0c0b8d3d965abf5844fc246ad3c276d99ed9daed3e1329cfbe052d35ef730f5b"
-    },
-    {
-      "path": "media/backgrounds/images/Events/callous11.webp",
-      "bytes": 97506,
-      "sha256": "bd24124a42149719ff03ec7cb3944798537fd928ab19a7f16c94e85f919fafa5"
     },
     {
       "path": "media/backgrounds/images/Events/cereaaal.avif",
@@ -1167,19 +1087,9 @@
       "sha256": "8315c2a07d3d5086ff767827a552d66fb4dea9ba8834599ddea76223d1916f2c"
     },
     {
-      "path": "media/backgrounds/images/Events/cereaaal.webp",
-      "bytes": 841062,
-      "sha256": "9202551638c87f040f08ba71f3b1811a6b6c4c07389f90d96c11a2593948478f"
-    },
-    {
       "path": "media/backgrounds/images/Events/chikasecondvisit1.avif",
       "bytes": 51123,
       "sha256": "5774131179394bac22a54bd02f8e86e005feda426220e7e5bf4865d405447e48"
-    },
-    {
-      "path": "media/backgrounds/images/Events/chikasecondvisit1.webp",
-      "bytes": 154826,
-      "sha256": "f0cc5c6f035786a0c8754fee06bd424ae755435941b5b4b08f933c0ce6768c3a"
     },
     {
       "path": "media/backgrounds/images/Events/chikasummer2mallgen.avif",
@@ -1187,19 +1097,9 @@
       "sha256": "846e18c6c4baa633700a86b789e6f4e07c664064a04c04808d9f7b77a9f0b32e"
     },
     {
-      "path": "media/backgrounds/images/Events/chikasummer2mallgen.webp",
-      "bytes": 220974,
-      "sha256": "654c55d47f9ecd212a2543aa14e255049a4444e89fb6ab82a9c27d2bc553bc98"
-    },
-    {
       "path": "media/backgrounds/images/Events/christmashome1.avif",
       "bytes": 137652,
       "sha256": "04d02c2736dcaea7ec2373831ea9225c98657b6b98fa1e613fb5d0c93b9c6d2c"
-    },
-    {
-      "path": "media/backgrounds/images/Events/christmashome1.webp",
-      "bytes": 311936,
-      "sha256": "31c2e698c1e04cc75a90e740c00b41136dd6c9d59e67434af122dfcee7686b5a"
     },
     {
       "path": "media/backgrounds/images/Events/christmashome12.avif",
@@ -1207,19 +1107,9 @@
       "sha256": "da3bbb03a9ba7d589e026ea71468767741bd2d395df5519cac84b405b321b928"
     },
     {
-      "path": "media/backgrounds/images/Events/christmashome12.webp",
-      "bytes": 192786,
-      "sha256": "a98806a8877341c88eeb84afc5f891a83e10cf01aa206b01a04811749a8a3c7c"
-    },
-    {
       "path": "media/backgrounds/images/Events/christmaskaraoke1.avif",
       "bytes": 127973,
       "sha256": "eaafb286459616d482335fdb5dc05f063cd568dd9c3535a30b5ce1e1c44e70e3"
-    },
-    {
-      "path": "media/backgrounds/images/Events/christmaskaraoke1.webp",
-      "bytes": 307370,
-      "sha256": "aec4438bbccf374a78f1cf9235561109509ad66a3c59df520f00e24dd9804f8b"
     },
     {
       "path": "media/backgrounds/images/Events/churchglow1.avif",
@@ -1227,19 +1117,9 @@
       "sha256": "daa5690bcd5c32ca688082e1e9198bc6f8c643897da4525d996d9f267799bbbf"
     },
     {
-      "path": "media/backgrounds/images/Events/churchglow1.webp",
-      "bytes": 272186,
-      "sha256": "6623bb655dfc386a233e7061eb4eebb9d23800ab2ff309115c3d03001f2f71f2"
-    },
-    {
       "path": "media/backgrounds/images/Events/confession3.avif",
       "bytes": 73427,
       "sha256": "afcc79e4f1590447589191adc62c063ca63f4c410486285619609e8552286548"
-    },
-    {
-      "path": "media/backgrounds/images/Events/confession3.webp",
-      "bytes": 197972,
-      "sha256": "2dc964a8cc43f08344248155e429b195f915e59f113f3f78665e91c0c9668a91"
     },
     {
       "path": "media/backgrounds/images/Events/cupcaketable1.avif",
@@ -1247,19 +1127,9 @@
       "sha256": "2aef15b62ad55d23f29fed385ccd7de1469b4ed7e1745279a9ee37116165806b"
     },
     {
-      "path": "media/backgrounds/images/Events/cupcaketable1.webp",
-      "bytes": 239972,
-      "sha256": "a049ec71f2e4e045b3d95a72417ce8201c190207acc09636efe92e198940a01d"
-    },
-    {
       "path": "media/backgrounds/images/Events/deathball30.avif",
       "bytes": 209627,
       "sha256": "7d0225f6dbe23b8c966505f7ac2b5c144b7e1f145a32174ccaedb5701ceb9a6d"
-    },
-    {
-      "path": "media/backgrounds/images/Events/deathball30.webp",
-      "bytes": 567718,
-      "sha256": "3ab469bdedb4ea0d7b4ea20ed7269f0d05940c0f2461343fce18ceb248505e14"
     },
     {
       "path": "media/backgrounds/images/Events/dodgingsnowflakes18.avif",
@@ -1267,19 +1137,9 @@
       "sha256": "76817a896973e64a72541a9ddcb68bc46044c96311bcaf8021bd418d08cf3f31"
     },
     {
-      "path": "media/backgrounds/images/Events/dodgingsnowflakes18.webp",
-      "bytes": 320484,
-      "sha256": "1066432f6e0c55eeea824b44035f1b6a1e187322682a753c9b450c560a2a0746"
-    },
-    {
       "path": "media/backgrounds/images/Events/dormeightfourhall2.avif",
       "bytes": 108664,
       "sha256": "3f1dac53f9d04e7b7399a03366de8d9b1c7bbbf2d80712fa6ede32705b92e1e0"
-    },
-    {
-      "path": "media/backgrounds/images/Events/dormeightfourhall2.webp",
-      "bytes": 276186,
-      "sha256": "eaf8fbddce5f91a0dcd7175880ac807d20cb8933787a7f04848aab18219a2d8f"
     },
     {
       "path": "media/backgrounds/images/Events/drown0.avif",
@@ -1287,19 +1147,9 @@
       "sha256": "50678e55b6783543488722b6f6fa40bfd94b6ec02cb97eb1c4231d81cef55881"
     },
     {
-      "path": "media/backgrounds/images/Events/drown0.webp",
-      "bytes": 405804,
-      "sha256": "07ee48185f440ab59f645a6efb2c38fbf66cc4d439d88ee659f00c6a45142373"
-    },
-    {
       "path": "media/backgrounds/images/Events/eggwar4.avif",
       "bytes": 88423,
       "sha256": "ee9cf706bcb5d967db9ab1a9a0ff7e1e73a7d8b1a25e85faf9ad2b2f6af397f8"
-    },
-    {
-      "path": "media/backgrounds/images/Events/eggwar4.webp",
-      "bytes": 308622,
-      "sha256": "fec25659fd1a533828a1a69c485e9ea05b4104e436bdb2570cebb4a3903ffb99"
     },
     {
       "path": "media/backgrounds/images/Events/fireflies21.avif",
@@ -1307,19 +1157,9 @@
       "sha256": "290cb6bae392151a15daa6a10c87e630736f5502c2485b26db2716def86c6244"
     },
     {
-      "path": "media/backgrounds/images/Events/fireflies21.webp",
-      "bytes": 197776,
-      "sha256": "f9856bad959ada47b2f6b8c0a0e26004e168bc72e5838550955a1a1eb721a625"
-    },
-    {
       "path": "media/backgrounds/images/Events/fivelegs1.avif",
       "bytes": 135598,
       "sha256": "f074b7551700c3a90c321f9483abe2bb99f89558117a4275dc4a823e8339b9af"
-    },
-    {
-      "path": "media/backgrounds/images/Events/fivelegs1.webp",
-      "bytes": 440392,
-      "sha256": "f4fa1a30530916d4119f330c139906d5cb0a1b3afbde5deb705baf4fa92cd473"
     },
     {
       "path": "media/backgrounds/images/Events/futabalustten6.avif",
@@ -1327,19 +1167,9 @@
       "sha256": "540462aa0d344c392418a170bf027b78c018da246eebdb9b4d0fb18fb68014c1"
     },
     {
-      "path": "media/backgrounds/images/Events/futabalustten6.webp",
-      "bytes": 240966,
-      "sha256": "4b7265e2c2ccb0396d06d89cbb8371aeee8502f964fe37208e15450370d02bd1"
-    },
-    {
       "path": "media/backgrounds/images/Events/futabamorninggen2.avif",
       "bytes": 100136,
       "sha256": "7f711e78fc76c705dcf4d79c276d5babbface71ac9fcf55c0d37d1036f28db54"
-    },
-    {
-      "path": "media/backgrounds/images/Events/futabamorninggen2.webp",
-      "bytes": 256072,
-      "sha256": "30384e1568882b16f7dd60b09d85f14c63fdb7c66dd82f2f5c44b2e3b257d9e3"
     },
     {
       "path": "media/backgrounds/images/Events/gamerbattle1.avif",
@@ -1347,19 +1177,9 @@
       "sha256": "010131bd99a936792491bf7923c3780322143c35ddc85e50a54c9f2e0348fe7b"
     },
     {
-      "path": "media/backgrounds/images/Events/gamerbattle1.webp",
-      "bytes": 309948,
-      "sha256": "ac131435972f2533ae1c483159c7a9891abeb9c2f254fb6799a8f3d062b5e3f0"
-    },
-    {
       "path": "media/backgrounds/images/Events/gameworld1.avif",
       "bytes": 144260,
       "sha256": "9b89675d0a3a1a1bc87b311c9108b69d9a9105dbca622c25f9cd4a3450e4e2c2"
-    },
-    {
-      "path": "media/backgrounds/images/Events/gameworld1.webp",
-      "bytes": 428644,
-      "sha256": "4df10b5a37231efd8b8e10c2c4ea6e8bbf648d685fabc91555cfb74f6163cbe6"
     },
     {
       "path": "media/backgrounds/images/Events/gameworld19.avif",
@@ -1367,19 +1187,9 @@
       "sha256": "82cae1ed3a7714efadceac59177fd4222ad4d6561d0155ffdbc42fc47911c213"
     },
     {
-      "path": "media/backgrounds/images/Events/gameworld19.webp",
-      "bytes": 362848,
-      "sha256": "36e32e53473ea071a7970d8b369f53e9dad9a234be03af1513bbc793ac0d9f69"
-    },
-    {
       "path": "media/backgrounds/images/Events/gameworld6.avif",
       "bytes": 175519,
       "sha256": "2862e0078532677a7cd70cf099755d0dedf12aa4453ed87e2f59b976aea2d760"
-    },
-    {
-      "path": "media/backgrounds/images/Events/gameworld6.webp",
-      "bytes": 499792,
-      "sha256": "6301cc00be079ca2ac75154234fada140d953ace529aa35a109fe868a00aab92"
     },
     {
       "path": "media/backgrounds/images/Events/goodnight1.avif",
@@ -1387,19 +1197,9 @@
       "sha256": "124d23ee4220f38dfe79a19bef3745fd7cbeebc900bf063fb0fc5ee40846e5ad"
     },
     {
-      "path": "media/backgrounds/images/Events/goodnight1.webp",
-      "bytes": 252490,
-      "sha256": "a4ed3d30c16536115fe5087c5f24af6de1705d054f29e99f59fe6939973f9953"
-    },
-    {
       "path": "media/backgrounds/images/Events/green22.avif",
       "bytes": 46694,
       "sha256": "ebddf0a3a9ee7bf3272e2d6f156bf3168ce935fb82a2f8d1a3d1c22dbfee0cdc"
-    },
-    {
-      "path": "media/backgrounds/images/Events/green22.webp",
-      "bytes": 129210,
-      "sha256": "39d1fdeb0b2347ef85b15ea46f0beb23d40b8bd466b8f4a7e6eea51ee8cbaf8c"
     },
     {
       "path": "media/backgrounds/images/Events/hanabi4.avif",
@@ -1407,19 +1207,9 @@
       "sha256": "d79793594a80801a4f9f3b4e66788e4e4225defdbe6acc148b551b9c40505d63"
     },
     {
-      "path": "media/backgrounds/images/Events/hanabi4.webp",
-      "bytes": 341338,
-      "sha256": "24efe00e33de97cd0fda892a205baf46464a6557e69caedb36c191de5e70ecd1"
-    },
-    {
       "path": "media/backgrounds/images/Events/happydays4.avif",
       "bytes": 260402,
       "sha256": "6794ced575a8eb35c7f437ddbcd52a9b2b9048c54c471dbdadb067e773e37c0d"
-    },
-    {
-      "path": "media/backgrounds/images/Events/happydays4.webp",
-      "bytes": 474118,
-      "sha256": "98913f02ac434bfdb7257dd3f5f301ef66aa5dc1ba6a8c09a58f7019c9f17059"
     },
     {
       "path": "media/backgrounds/images/Events/her1.avif",
@@ -1427,19 +1217,9 @@
       "sha256": "580de1fe7a1bf320329a2a6e4eeea74a6f79c98d0693ec687a9dd42c706b24b8"
     },
     {
-      "path": "media/backgrounds/images/Events/her1.webp",
-      "bytes": 180778,
-      "sha256": "067333d9931b32230da0073c196f128371bb8dd6f33ce31bc8b369c82740adcb"
-    },
-    {
       "path": "media/backgrounds/images/Events/hoorayanotherreset4.avif",
       "bytes": 26676,
       "sha256": "c886f1c8a82a99d8034fc9585b931ab55a2ff494c67a3f399b419a4daf094541"
-    },
-    {
-      "path": "media/backgrounds/images/Events/hoorayanotherreset4.webp",
-      "bytes": 94792,
-      "sha256": "b8af93c8143797de31b948dbf7735f1cc7e8590f2364bd568d37b2e9047f2215"
     },
     {
       "path": "media/backgrounds/images/Events/imaniscavenge4.avif",
@@ -1447,19 +1227,9 @@
       "sha256": "79d557b100bc6a3d4838a92a5b4881791a36f9efcbb46c766139fa114420fb8b"
     },
     {
-      "path": "media/backgrounds/images/Events/imaniscavenge4.webp",
-      "bytes": 424022,
-      "sha256": "115aadedbc937512aecda1e9286a9537d25f52b8bc5805d3e1d50d631c5df2c9"
-    },
-    {
       "path": "media/backgrounds/images/Events/iotearoom1.avif",
       "bytes": 37880,
       "sha256": "a1feb58b3405ec9609c965ea20cd9dfd44ac50f5fab779556d6654013adf1194"
-    },
-    {
-      "path": "media/backgrounds/images/Events/iotearoom1.webp",
-      "bytes": 112380,
-      "sha256": "02f1ec6bb9717a6cd24bf81e61dd3387bfb5047480dce32e94a4d74e420a6678"
     },
     {
       "path": "media/backgrounds/images/Events/itgoesdeeper20.avif",
@@ -1467,19 +1237,9 @@
       "sha256": "f77e583371ca90836425c63e01470ed1301e14c69f9a3fed7c20ed6904ebeb6d"
     },
     {
-      "path": "media/backgrounds/images/Events/itgoesdeeper20.webp",
-      "bytes": 130890,
-      "sha256": "c29b955079be0ee036bf16e8468b22354452159d3f0197cf7259c1a109fd6774"
-    },
-    {
       "path": "media/backgrounds/images/Events/kaorianotherhunt1.avif",
       "bytes": 155866,
       "sha256": "d2978ebaff745cfa512bf0c09ededcffd06f7dcc6b8896727787505f9f48f713"
-    },
-    {
-      "path": "media/backgrounds/images/Events/kaorianotherhunt1.webp",
-      "bytes": 501968,
-      "sha256": "4a9bda7e45fd6be4df52f37a07c1d37f221207ab5a5e6ef6c632f47ea643b568"
     },
     {
       "path": "media/backgrounds/images/Events/karinthirddate1.avif",
@@ -1487,19 +1247,9 @@
       "sha256": "d49094e6f03befd27e8d088bb66d1fa46e54bb8929ebfc7871645a63a11b7cd7"
     },
     {
-      "path": "media/backgrounds/images/Events/karinthirddate1.webp",
-      "bytes": 342932,
-      "sha256": "b1c6382f8df45406235579bd0ea363a8bf85e9efd92fe42e7143f8f6e4268d35"
-    },
-    {
       "path": "media/backgrounds/images/Events/kirinfire5.avif",
       "bytes": 110149,
       "sha256": "6513bf7b69caa7f0341e15e9cff73572da959a316dc92a018582e9af6a532b7c"
-    },
-    {
-      "path": "media/backgrounds/images/Events/kirinfire5.webp",
-      "bytes": 291722,
-      "sha256": "5738bc1802acba780b895641c4ae5680c777e10199cf143e6f4e01ce5cb1e531"
     },
     {
       "path": "media/backgrounds/images/Events/kirinmassage1.avif",
@@ -1507,19 +1257,9 @@
       "sha256": "d7df5da356ec7dd4ed34e0fe17c12f32ed0005a600e6c3e7481ca5c7f5168275"
     },
     {
-      "path": "media/backgrounds/images/Events/kirinmassage1.webp",
-      "bytes": 267284,
-      "sha256": "181da92738515f44e1083e9e60a935a3653c71fbf0e037d690251a0db1df448d"
-    },
-    {
       "path": "media/backgrounds/images/Events/kirinxmanhall1.avif",
       "bytes": 199600,
       "sha256": "f155438e28e7b334e15e586fa2d048120e7bb823af5a0f75ac4768f3fc7100a1"
-    },
-    {
-      "path": "media/backgrounds/images/Events/kirinxmanhall1.webp",
-      "bytes": 396390,
-      "sha256": "adb425d0fec173d2ee29b502b5caa032f9ef66015749295cc516c2813c8999b0"
     },
     {
       "path": "media/backgrounds/images/Events/knifeboy13.avif",
@@ -1527,19 +1267,9 @@
       "sha256": "75aee97cb6cff7c74cf3f2a3b348ce6ad9fd600a67e70bee4cf049e867eba53f"
     },
     {
-      "path": "media/backgrounds/images/Events/knifeboy13.webp",
-      "bytes": 249806,
-      "sha256": "c7a74a977160d72a233a0c4391cafb1847f794ae31c03e8798e020708005e94b"
-    },
-    {
       "path": "media/backgrounds/images/Events/lessonone2.avif",
       "bytes": 62884,
       "sha256": "87960ac47379e16ff43ef9e1840fcdbcad2e5bbf08365dfea22b843cc5e50917"
-    },
-    {
-      "path": "media/backgrounds/images/Events/lessonone2.webp",
-      "bytes": 180774,
-      "sha256": "73de08ebcfd9af75eddb06e5bde856eedd4270bb431b5f0f3f5217d6f01bf196"
     },
     {
       "path": "media/backgrounds/images/Events/lostinaplace12.avif",
@@ -1547,19 +1277,9 @@
       "sha256": "5f75b34953398cb27965556bb8c506c83f20eeb96cd03a4302f4b5cb0b9f1218"
     },
     {
-      "path": "media/backgrounds/images/Events/lostinaplace12.webp",
-      "bytes": 205262,
-      "sha256": "a7c78a3c9505f4292ad8911c688b6609bc87dbbb8237e9d5830513039ba7cffb"
-    },
-    {
       "path": "media/backgrounds/images/Events/makihhg9.avif",
       "bytes": 85060,
       "sha256": "eba806dc60864854640a48b39b23c64a4ae5aea834069cc6dbaa3ffb357ed41b"
-    },
-    {
-      "path": "media/backgrounds/images/Events/makihhg9.webp",
-      "bytes": 232196,
-      "sha256": "747cd361443593bcd21e4cd44e52f3ad5030fd197c286fda726d4ce6529bba6d"
     },
     {
       "path": "media/backgrounds/images/Events/makoffice0.avif",
@@ -1567,19 +1287,9 @@
       "sha256": "32e4d0ef0fcced1864478dadbaba63118f6e92dadb284287ecd3ab397efd592b"
     },
     {
-      "path": "media/backgrounds/images/Events/makoffice0.webp",
-      "bytes": 207790,
-      "sha256": "5cf5a3fbc10e081bd368599fc006824687d99a98bcaff831eb21730fe76f1a01"
-    },
-    {
       "path": "media/backgrounds/images/Events/mayaanduta16.avif",
       "bytes": 87703,
       "sha256": "702ee9bd77a37357dd5e2a01e147d36685b4401736edf4b532df03f58c27a0cd"
-    },
-    {
-      "path": "media/backgrounds/images/Events/mayaanduta16.webp",
-      "bytes": 236202,
-      "sha256": "628a7f2293212b900ff9994bae3a97635df721648597d11bd6b55383c8903241"
     },
     {
       "path": "media/backgrounds/images/Events/mayacg2.avif",
@@ -1587,19 +1297,9 @@
       "sha256": "cd820fbacc4aff4a8cf85c5b3c996e9abb167b7d861679a8713304e0c709f519"
     },
     {
-      "path": "media/backgrounds/images/Events/mayacg2.webp",
-      "bytes": 153456,
-      "sha256": "63e1c52ad424c19d8c3fdf48221a49131e7289673a0826f2062596dc0f259285"
-    },
-    {
       "path": "media/backgrounds/images/Events/mayafestival9.avif",
       "bytes": 132965,
       "sha256": "d40d12747447a1fa5c3a1e85ab862c7fd97270151c1a40c0c133398b65557e43"
-    },
-    {
-      "path": "media/backgrounds/images/Events/mayafestival9.webp",
-      "bytes": 347812,
-      "sha256": "91a9f31258aeea823b7b00bd113662d26e5d981d9a6f5ad598cc05e1d6b92011"
     },
     {
       "path": "media/backgrounds/images/Events/mayalantern1.avif",
@@ -1607,19 +1307,9 @@
       "sha256": "9c2edaac5f24f05f6e61610aa2b482454709cbad1627893228df47c07e45e870"
     },
     {
-      "path": "media/backgrounds/images/Events/mayalantern1.webp",
-      "bytes": 181832,
-      "sha256": "994a3acdb217dbd9fd0222e751bb5d7a2c7a87b4a38e7fcd3c263288d3b59842"
-    },
-    {
       "path": "media/backgrounds/images/Events/mayanightwalk1.avif",
       "bytes": 81048,
       "sha256": "9192380d9018da0992b9d36612c905cc4f38937d8a792b632991e3a9277fdeff"
-    },
-    {
-      "path": "media/backgrounds/images/Events/mayanightwalk1.webp",
-      "bytes": 217616,
-      "sha256": "91518c7d77f21a9720f99251fb7824f2d1dbc1768bf43d9015755ada02ef5c32"
     },
     {
       "path": "media/backgrounds/images/Events/mikuhjinv1.avif",
@@ -1627,19 +1317,9 @@
       "sha256": "68ec0dad9a06f153955da5319dcf939feb0a362135fb54872711d254308e32f2"
     },
     {
-      "path": "media/backgrounds/images/Events/mikuhjinv1.webp",
-      "bytes": 130106,
-      "sha256": "b751278cfb81e589159bd7a33c1d1bf695d1e886d9b17feac357f9cf4ec708cf"
-    },
-    {
       "path": "media/backgrounds/images/Events/mikusoccergen2.avif",
       "bytes": 85780,
       "sha256": "cb4bdcfce6d98297a43c301e2b885a583c0e2060ab3563ace54f8c2d5f6e7780"
-    },
-    {
-      "path": "media/backgrounds/images/Events/mikusoccergen2.webp",
-      "bytes": 267566,
-      "sha256": "3132344fdafe962cbc9ec545d4b8b25c63e7ade1e94d3273116b89ba8085aab4"
     },
     {
       "path": "media/backgrounds/images/Events/mollyarcadedate1.avif",
@@ -1647,19 +1327,9 @@
       "sha256": "2d41901b80635543fd92b43432c241cc29785516c3c734be6558a136097eea4f"
     },
     {
-      "path": "media/backgrounds/images/Events/mollyarcadedate1.webp",
-      "bytes": 311188,
-      "sha256": "f4d955387695da69de61c44ca41ac52e2a5338e3a7639f299b19b328bc4249d1"
-    },
-    {
       "path": "media/backgrounds/images/Events/mollywind13.avif",
       "bytes": 94442,
       "sha256": "cde57bf173b97d1d86b91b32b14d8464000bd799c9d8762288a0cb6152683fc1"
-    },
-    {
-      "path": "media/backgrounds/images/Events/mollywind13.webp",
-      "bytes": 263974,
-      "sha256": "d681c6394b08a779f7201b6a4ded8fe191551292ac526282ea62581e4c3b2870"
     },
     {
       "path": "media/backgrounds/images/Events/newdespacito1.avif",
@@ -1667,19 +1337,9 @@
       "sha256": "ab949cfd1572f809ac704a412f6df97cf5b2e0cf15f664368ea0451bf84981bd"
     },
     {
-      "path": "media/backgrounds/images/Events/newdespacito1.webp",
-      "bytes": 261418,
-      "sha256": "e1765d2b911113c91fb9c64becaac7461f72b429b759f9b110a3f93331b271d7"
-    },
-    {
       "path": "media/backgrounds/images/Events/newfirstday7.avif",
       "bytes": 71346,
       "sha256": "5bc5a9e14463f366ea57d1a89d3b783222a2633fc7d41ad49bf353bc476cad9e"
-    },
-    {
-      "path": "media/backgrounds/images/Events/newfirstday7.webp",
-      "bytes": 191714,
-      "sha256": "5b06f7d15cedee76abf2b9e60ded65fbe2bd76e3ae85ee6605e3c7f41ecdfa91"
     },
     {
       "path": "media/backgrounds/images/Events/newroom1.avif",
@@ -1687,19 +1347,9 @@
       "sha256": "1d26482a4d6316fbbec9128140b68b7023107789d2df67a9cc2f8a26dcace0cf"
     },
     {
-      "path": "media/backgrounds/images/Events/newroom1.webp",
-      "bytes": 159506,
-      "sha256": "0403fa80fc4d184ddbf369461b79ad28a8295156e0b215a32e5bae3cf693093d"
-    },
-    {
       "path": "media/backgrounds/images/Events/newroom14.avif",
       "bytes": 62745,
       "sha256": "c17da12b88d9425b3654db4f9da192464be90e4e4ca4263699426ee7a42eadad"
-    },
-    {
-      "path": "media/backgrounds/images/Events/newroom14.webp",
-      "bytes": 185042,
-      "sha256": "35de82050b119d9dae3fa3a790948acfeb3c8b264bb4e249aa3b23cd8b7ac39b"
     },
     {
       "path": "media/backgrounds/images/Events/nikidateten11.avif",
@@ -1707,19 +1357,9 @@
       "sha256": "43c8b4269b12e733bc9e014aba7df3a39d11004553cb002e31026f45a04a9431"
     },
     {
-      "path": "media/backgrounds/images/Events/nikidateten11.webp",
-      "bytes": 259970,
-      "sha256": "f1a03e901298c4893c841a362b4b1dd36ce1ce1cf4dd499549f1640b8a56cf61"
-    },
-    {
       "path": "media/backgrounds/images/Events/nikiinvitehub.avif",
       "bytes": 44126,
       "sha256": "2f3c95c101327337a8defca780397474088130d1d28c6e28cce71ce93c1bcfdf"
-    },
-    {
-      "path": "media/backgrounds/images/Events/nikiinvitehub.webp",
-      "bytes": 137840,
-      "sha256": "b6f8cb3c6d6102987a790e892aa5db47dc35675a431243a4e09ad48fad1f1188"
     },
     {
       "path": "media/backgrounds/images/Events/nodokaispretty1.avif",
@@ -1727,19 +1367,9 @@
       "sha256": "99816e412f3014f9b3b2c0f4d339bcfc2d089eff89c2ac9117ec01df99aa01c7"
     },
     {
-      "path": "media/backgrounds/images/Events/nodokaispretty1.webp",
-      "bytes": 408834,
-      "sha256": "0b75f33afea16c5f94825717756ebea363feeb009cd1a937a75ba26c3b2fbd20"
-    },
-    {
       "path": "media/backgrounds/images/Events/nodokascene1.avif",
       "bytes": 43110,
       "sha256": "6ac4b7fc265228ef2b883a151a7a0ffd76a45f94a536d5c6daf3d615366c8197"
-    },
-    {
-      "path": "media/backgrounds/images/Events/nodokascene1.webp",
-      "bytes": 122834,
-      "sha256": "01307ab5da849d7023e73820d075aeb5a184f9eb5e944763964760181362a0d8"
     },
     {
       "path": "media/backgrounds/images/Events/norikobathroom1.avif",
@@ -1747,19 +1377,9 @@
       "sha256": "4bed0b455e1c7c311d46c2b5df9670b9367d2df01d22903f604dc65e2ef587c7"
     },
     {
-      "path": "media/backgrounds/images/Events/norikobathroom1.webp",
-      "bytes": 265614,
-      "sha256": "35acf9888daf955750c23b87dfa487b788eb8990b8bcb894b0060db3eed7ed6e"
-    },
-    {
       "path": "media/backgrounds/images/Events/norikofire15.avif",
       "bytes": 94775,
       "sha256": "5ff1e484d8ab17d62e08a46ab35d3de0434c1e6f5736ccf179e5f8cd085f7fab"
-    },
-    {
-      "path": "media/backgrounds/images/Events/norikofire15.webp",
-      "bytes": 254678,
-      "sha256": "762fdf97c02d51b6bb218a5d30c9b23ad6b4f7a7bfc5e432440a15678b502445"
     },
     {
       "path": "media/backgrounds/images/Events/norikofire18.avif",
@@ -1767,19 +1387,9 @@
       "sha256": "9d219e3d8bbedc0442c0d0ddb196f537a19c34285db1b5ff0fc2c1426f3dedcf"
     },
     {
-      "path": "media/backgrounds/images/Events/norikofire18.webp",
-      "bytes": 153940,
-      "sha256": "21383985e271529f84b65215917f64c11790e9d737b5cd3ea4be7e18d336cab8"
-    },
-    {
       "path": "media/backgrounds/images/Events/norikospresent8.avif",
       "bytes": 123082,
       "sha256": "020dcb14a49ed310e609207306d5f7ed980efb4f1a4443b9caaf9ee6950b47f8"
-    },
-    {
-      "path": "media/backgrounds/images/Events/norikospresent8.webp",
-      "bytes": 286732,
-      "sha256": "4313837eba0007c85fb800180e8071142c048b0f3c3a194b50d628c495b36e28"
     },
     {
       "path": "media/backgrounds/images/Events/norikosummer2noongen.avif",
@@ -1787,19 +1397,9 @@
       "sha256": "50f9ae51a3dcbc92670142157b2dd783445553b405d811d43622de876c1f8e1a"
     },
     {
-      "path": "media/backgrounds/images/Events/norikosummer2noongen.webp",
-      "bytes": 228066,
-      "sha256": "399a09160f2319963389f60bd9cbd0ba3e18514d16b2357daa781fd55004e14b"
-    },
-    {
       "path": "media/backgrounds/images/Events/obstacles1.avif",
       "bytes": 134214,
       "sha256": "435ff313438bc199098cfb492460ab8fb548988fbefc8617b47b7305f25135dc"
-    },
-    {
-      "path": "media/backgrounds/images/Events/obstacles1.webp",
-      "bytes": 434010,
-      "sha256": "2078e4e5ad647269f9b5d2bc7a30afda33d63ec186f34565a96e1cfe2cdb114f"
     },
     {
       "path": "media/backgrounds/images/Events/ohnoyoureawakeagain19.avif",
@@ -1807,19 +1407,9 @@
       "sha256": "775cc1b061fb7bc59705c3fb7b226c06c07fdab3cc2ca25ad295d9ad871f892c"
     },
     {
-      "path": "media/backgrounds/images/Events/ohnoyoureawakeagain19.webp",
-      "bytes": 249974,
-      "sha256": "fb3d826f3d888886be19bd7c900f070e4068a09e57db1c24b3b2372e28d8238f"
-    },
-    {
       "path": "media/backgrounds/images/Events/otohamaya3.avif",
       "bytes": 53017,
       "sha256": "fddd91e1fb71cead7e5554177f7bd8cf6f48b6a3ebfee473c073cc0019a35f83"
-    },
-    {
-      "path": "media/backgrounds/images/Events/otohamaya3.webp",
-      "bytes": 210874,
-      "sha256": "64935c3f4232b494062d68d30f7fb482d5563b8cb76d727e70f0ab7ae4c32fef"
     },
     {
       "path": "media/backgrounds/images/Events/otohaparkgen.avif",
@@ -1827,19 +1417,9 @@
       "sha256": "5302e8bd15e5ceec55e75239f43be90db77b51b2f5f5498e9917a848b76d82d9"
     },
     {
-      "path": "media/backgrounds/images/Events/otohaparkgen.webp",
-      "bytes": 358192,
-      "sha256": "0a0b07b2e3542a29b55aa17c61458807988968fa3b8bff2d8080e05e01bf6ef0"
-    },
-    {
       "path": "media/backgrounds/images/Events/papercity70.avif",
       "bytes": 111629,
       "sha256": "d4c3290bc1a3c1930f5b48a58db2d7980d458d545e611f5a1627e0769ad8eaf5"
-    },
-    {
-      "path": "media/backgrounds/images/Events/papercity70.webp",
-      "bytes": 430778,
-      "sha256": "97c61466dc04e8609363060bf86174ead887f1baf241d8e50c374f0bae23d89a"
     },
     {
       "path": "media/backgrounds/images/Events/partybeforethe9.avif",
@@ -1847,19 +1427,9 @@
       "sha256": "7a43f8846837e8c778fd7338d0308188e6cb5f76ca434094005db2a2e1c76e4a"
     },
     {
-      "path": "media/backgrounds/images/Events/partybeforethe9.webp",
-      "bytes": 330598,
-      "sha256": "7d7f6094e108dedb7c0897d0cb696e5739f474a10f305fab36a42e7047d7d298"
-    },
-    {
       "path": "media/backgrounds/images/Events/picnicinspace1.avif",
       "bytes": 190832,
       "sha256": "6d403a804888835f29b14072ac9ddeb8a8d6e225a3debcb58b161add0974337c"
-    },
-    {
-      "path": "media/backgrounds/images/Events/picnicinspace1.webp",
-      "bytes": 419052,
-      "sha256": "f4a25521050ef3dcec552186959d2032067c404b095920a78e2a6b66d46f1360"
     },
     {
       "path": "media/backgrounds/images/Events/poolparty1.avif",
@@ -1867,19 +1437,9 @@
       "sha256": "0c8e9bf52dea56dc3f86b79cbd6e54122bcc87e035e604a3763c567e237acfe9"
     },
     {
-      "path": "media/backgrounds/images/Events/poolparty1.webp",
-      "bytes": 350934,
-      "sha256": "330cab0ddfa887c78ed602ccfd4fb2306b305b21996021e97f749eee028444e4"
-    },
-    {
       "path": "media/backgrounds/images/Events/poorgirldoggystyle9.avif",
       "bytes": 67893,
       "sha256": "f277988287ace0423831922f7021b268677e4426328fedd90d165a4c42d0a124"
-    },
-    {
-      "path": "media/backgrounds/images/Events/poorgirldoggystyle9.webp",
-      "bytes": 182636,
-      "sha256": "c55a8c549d55fed35276cefa3f5f3639f4c32136c7239a4621669b2506402764"
     },
     {
       "path": "media/backgrounds/images/Events/postapocalypsekaraoke1.avif",
@@ -1887,19 +1447,9 @@
       "sha256": "e6e7545e6c47e9b7df164e8527475241ca699542f53b23888425165ed6353f2c"
     },
     {
-      "path": "media/backgrounds/images/Events/postapocalypsekaraoke1.webp",
-      "bytes": 342756,
-      "sha256": "de48e23ab6e3cbb817b8f17ca743f8fee3f73dc87791e443b85cc7c136735373"
-    },
-    {
       "path": "media/backgrounds/images/Events/rapbattle14.avif",
       "bytes": 139887,
       "sha256": "018fc9a0694077a6588f14522a58b7df446ae2fae4644997992d263f07371d99"
-    },
-    {
-      "path": "media/backgrounds/images/Events/rapbattle14.webp",
-      "bytes": 331784,
-      "sha256": "d370e887b22f6233fa97dc57b5ed6a15b8e6fdff725f0052cc757a49db6416e6"
     },
     {
       "path": "media/backgrounds/images/Events/relayrace2.avif",
@@ -1907,19 +1457,9 @@
       "sha256": "47f1eede82eaeb31defdf5fc35320df6d8156918bd056b284b4884049cc1fc32"
     },
     {
-      "path": "media/backgrounds/images/Events/relayrace2.webp",
-      "bytes": 372466,
-      "sha256": "a8981a057288539c1b1cfa8881fca5104c1451c399ef4fac8d2041e5f23ce614"
-    },
-    {
       "path": "media/backgrounds/images/Events/remembertoevent4.avif",
       "bytes": 95055,
       "sha256": "8fbca269c916f2f5c13916b284fdddd85c8dd13bcd5088cd3188765d9ba428cc"
-    },
-    {
-      "path": "media/backgrounds/images/Events/remembertoevent4.webp",
-      "bytes": 216948,
-      "sha256": "ad88c7bce8303d60d91be0cecd6eedc0d9f5fa71e4b61f232df173d2b9a5d134"
     },
     {
       "path": "media/backgrounds/images/Events/ringlow1.avif",
@@ -1927,19 +1467,9 @@
       "sha256": "2d9dd1950b197166a5e3f568689ae2fe0930a952578f5ef7679a1e7506b063b7"
     },
     {
-      "path": "media/backgrounds/images/Events/ringlow1.webp",
-      "bytes": 165694,
-      "sha256": "b821f34ef5712485853eba4b780c8f91d7b8bbbb53968ec0d33d434b845f125c"
-    },
-    {
       "path": "media/backgrounds/images/Events/rinisfine1.avif",
       "bytes": 37840,
       "sha256": "bc48c2bb2df07c772efbb90704e69e8cacbeed1d247b132f55cf3e82df9b6b37"
-    },
-    {
-      "path": "media/backgrounds/images/Events/rinisfine1.webp",
-      "bytes": 109908,
-      "sha256": "5a61722fb98ac9356b86e640a37fab52b4fceadcc68b95cd5842aa929f5ed0e2"
     },
     {
       "path": "media/backgrounds/images/Events/rinisstillfine9.avif",
@@ -1947,19 +1477,9 @@
       "sha256": "1d45031fb69fdb4e2773544201e220b70ceb5c1d31e5456ca1a631212be4127a"
     },
     {
-      "path": "media/backgrounds/images/Events/rinisstillfine9.webp",
-      "bytes": 176678,
-      "sha256": "459733d516add28d2949026906f9a2fcf32907da4d7ffdc3d29c7a363a7d52a6"
-    },
-    {
       "path": "media/backgrounds/images/Events/samhain18.avif",
       "bytes": 64513,
       "sha256": "f1fd6982531ddcb5c375079eeaf3cdfc987a39f19665584532538c714ca8ff24"
-    },
-    {
-      "path": "media/backgrounds/images/Events/samhain18.webp",
-      "bytes": 176462,
-      "sha256": "5d4cfb4aa88405f7d4dbd89480de4f6a0b64a18fdd67140ea303de0823b92df2"
     },
     {
       "path": "media/backgrounds/images/Events/sanaatnight2.avif",
@@ -1967,19 +1487,9 @@
       "sha256": "240d9cf3221ceae8de5bb265626a8a5a6e9742df87c014f05bf741239fe37745"
     },
     {
-      "path": "media/backgrounds/images/Events/sanaatnight2.webp",
-      "bytes": 115702,
-      "sha256": "0635eca430c73fe1b3b0ccc3e85567d23abf07fe092240f54d8966c0358427d6"
-    },
-    {
       "path": "media/backgrounds/images/Events/sanabench13.avif",
       "bytes": 84462,
       "sha256": "c58193e7ddec7ef73ab873573a991c8f6c201612ff5cb433343f7fce8c62e3ba"
-    },
-    {
-      "path": "media/backgrounds/images/Events/sanabench13.webp",
-      "bytes": 216598,
-      "sha256": "99824d7e325f66a5d1ba63103e17edc8581815fa91f26a06e14cc4d4639408cd"
     },
     {
       "path": "media/backgrounds/images/Events/sanaisbetternow4.avif",
@@ -1987,19 +1497,9 @@
       "sha256": "99fb169daa901d93e8c5f478c563942f07c0636528baea8020eeea20259dec48"
     },
     {
-      "path": "media/backgrounds/images/Events/sanaisbetternow4.webp",
-      "bytes": 207976,
-      "sha256": "22dfbabf9994b455d8fe640764627797db7bfc3cc1f66d84d9d1e7360ade6b6a"
-    },
-    {
       "path": "media/backgrounds/images/Events/sanasnotacyclops6.avif",
       "bytes": 65687,
       "sha256": "c7cec6ac6fa690331c1110b5a0200cffc26a4fc88e56131bfc1bd4c6ad7c7c99"
-    },
-    {
-      "path": "media/backgrounds/images/Events/sanasnotacyclops6.webp",
-      "bytes": 195486,
-      "sha256": "871116a29e16510ed5a93688c2dd353aa6dc51d38cc111995e205ac8dbd5e9b4"
     },
     {
       "path": "media/backgrounds/images/Events/sanayasubeach12.avif",
@@ -2007,19 +1507,9 @@
       "sha256": "3f8a0f623c9b8449b39921c4c9b2771e9422d835c052e5cc82063b66aa358bec"
     },
     {
-      "path": "media/backgrounds/images/Events/sanayasubeach12.webp",
-      "bytes": 178000,
-      "sha256": "05076d5ac5a90adab6252ee22b296174ac4b9e880a44b278d3ebb03e05b90a15"
-    },
-    {
       "path": "media/backgrounds/images/Events/sarabar11.avif",
       "bytes": 100396,
       "sha256": "8d953bb9d732d98bad165caa4f060b7a3704b32bddde39ca6b699a1a2a2b1b13"
-    },
-    {
-      "path": "media/backgrounds/images/Events/sarabar11.webp",
-      "bytes": 270632,
-      "sha256": "65f9ca16ec29186609c68a41f89f4992636161e688934783c5d533c620d96236"
     },
     {
       "path": "media/backgrounds/images/Events/saranewapt3.avif",
@@ -2027,19 +1517,9 @@
       "sha256": "327da1003701d6a5cdd25a39a101ad422b00fd10ad0ee89a3c7053f2c6cf4a70"
     },
     {
-      "path": "media/backgrounds/images/Events/saranewapt3.webp",
-      "bytes": 255816,
-      "sha256": "8de9fdb652f557e8e015e58b5d472da38db5bbdd6bc049bc46558bb885082820"
-    },
-    {
       "path": "media/backgrounds/images/Events/scavengerhunt30.avif",
       "bytes": 100562,
       "sha256": "1e356a41e4004cc7352e13a3bc19181b3ab3057217b9c01f50e0472f4473fdb8"
-    },
-    {
-      "path": "media/backgrounds/images/Events/scavengerhunt30.webp",
-      "bytes": 261014,
-      "sha256": "d1d10bc93f57566829654b835781e16cf1c01cbc7b7e5a8f48e703b119efcbae"
     },
     {
       "path": "media/backgrounds/images/Events/secretsredux5.avif",
@@ -2047,19 +1527,9 @@
       "sha256": "ff3fb708d5c189a742688ca5ec6fa1693e63851cd3d9550484ac53438a93c6c6"
     },
     {
-      "path": "media/backgrounds/images/Events/secretsredux5.webp",
-      "bytes": 133298,
-      "sha256": "62c9c6f03446d206fe81b109307061d88fa63af4ad926e34a7436a807e4017bb"
-    },
-    {
       "path": "media/backgrounds/images/Events/senseifishbed1.avif",
       "bytes": 41842,
       "sha256": "a80136f1133eabe83b28dd03e5eed72a186aeddb1da88da988ad3acef99904a4"
-    },
-    {
-      "path": "media/backgrounds/images/Events/senseifishbed1.webp",
-      "bytes": 168732,
-      "sha256": "51b5a0181752ef814829f179f66588cb0b90e749367eba0f1633a5268f81b1e1"
     },
     {
       "path": "media/backgrounds/images/Events/sleepover4.avif",
@@ -2067,19 +1537,9 @@
       "sha256": "68043a38f3ad3d082d6c35c1d8e58de184f46f6db23e8a2a72709d74cdfaea6c"
     },
     {
-      "path": "media/backgrounds/images/Events/sleepover4.webp",
-      "bytes": 215818,
-      "sha256": "5d78dc1dfe937f0df44e45e9056605fdcab771bb8c72f940a857caf6668c49cf"
-    },
-    {
       "path": "media/backgrounds/images/Events/spinthebottle32.avif",
       "bytes": 97087,
       "sha256": "947b5efc55b4665a90a8d635533b73ddda61c0237ae473d882c22f209a549131"
-    },
-    {
-      "path": "media/backgrounds/images/Events/spinthebottle32.webp",
-      "bytes": 252444,
-      "sha256": "fb1878b0a22c253996c55996e8f77594d0be2912855aff7bcfe8b115fb5c8b96"
     },
     {
       "path": "media/backgrounds/images/Events/streetsfive1.avif",
@@ -2087,19 +1547,9 @@
       "sha256": "12822c78c6b71c0aaf869e971bfd9fa963b4bd314ec39a19013459ebeb9676b4"
     },
     {
-      "path": "media/backgrounds/images/Events/streetsfive1.webp",
-      "bytes": 164912,
-      "sha256": "dc1ff8b50bd3698d7ebf5816adc8dfb2a2e648ba7a710168bdf4acf3e6ef8455"
-    },
-    {
       "path": "media/backgrounds/images/Events/thirdthaum1.avif",
       "bytes": 147646,
       "sha256": "3b7459240629d72587dd515af0115511b5e52c6502c0fd086c56a58d64577419"
-    },
-    {
-      "path": "media/backgrounds/images/Events/thirdthaum1.webp",
-      "bytes": 346372,
-      "sha256": "c8113c68d247f25809cfedef24bd609ab5398437296dbd769ef57daa3155ffbf"
     },
     {
       "path": "media/backgrounds/images/Events/timetogrow1.avif",
@@ -2107,19 +1557,9 @@
       "sha256": "02d8d4709ea4992aceda5705d3476dfb60eb693add768b18f1fff54eea76ef4a"
     },
     {
-      "path": "media/backgrounds/images/Events/timetogrow1.webp",
-      "bytes": 140312,
-      "sha256": "08b14416a9eff1260a2b05fee83f9cbd6e48e4cbea8098fcc30255e67b6be996"
-    },
-    {
       "path": "media/backgrounds/images/Events/toukavending7.avif",
       "bytes": 87161,
       "sha256": "966ed04a9ec11f6d6ef4f509bbdf23c10b1e5a052b8ec87cc0c91dbcea6d6f39"
-    },
-    {
-      "path": "media/backgrounds/images/Events/toukavending7.webp",
-      "bytes": 230590,
-      "sha256": "0797e7ca07bbdbea66cf01019b788f6c51266b1db2237232c6ebc6600a9af291"
     },
     {
       "path": "media/backgrounds/images/Events/tryagain37.avif",
@@ -2127,19 +1567,9 @@
       "sha256": "06be9ec2ee2268ca4a1c9e40afd56905425934864b9b7671342ab049834a1c60"
     },
     {
-      "path": "media/backgrounds/images/Events/tryagain37.webp",
-      "bytes": 268502,
-      "sha256": "7915658f9fc0e4ca286401ecb29e72adf6ece2daf4e7eba1350b8619bc7a449f"
-    },
-    {
       "path": "media/backgrounds/images/Events/tsubasatour16.avif",
       "bytes": 231074,
       "sha256": "8c68bdf092add8ac7e8f6c19eeb792d14d1b655de1a66492537d3e9f45e88179"
-    },
-    {
-      "path": "media/backgrounds/images/Events/tsubasatour16.webp",
-      "bytes": 422790,
-      "sha256": "74e0996d3fe7f3bec5334f9b8c282d31aa41c0146a40eafe54f026c096cc94e9"
     },
     {
       "path": "media/backgrounds/images/Events/tsuneyogreenonion1.avif",
@@ -2147,19 +1577,9 @@
       "sha256": "be1c6b10a2734fff14710883213a2bd2dda01e6a70fd6ec4fc35745e5db829f0"
     },
     {
-      "path": "media/backgrounds/images/Events/tsuneyogreenonion1.webp",
-      "bytes": 250750,
-      "sha256": "5ef8a57499563075162b89a420c29be4306496407f74bae741772841b5411863"
-    },
-    {
       "path": "media/backgrounds/images/Events/utakaraoke13.avif",
       "bytes": 46931,
       "sha256": "cf27ba80842eb61b810bf88310ca40f937e42f613b4531aaaf5ac143064972ed"
-    },
-    {
-      "path": "media/backgrounds/images/Events/utakaraoke13.webp",
-      "bytes": 137278,
-      "sha256": "4989b4de76cbd8408ec261d4da8ce97cbd78be6cbf9d659e41a875f59c175492"
     },
     {
       "path": "media/backgrounds/images/Events/utamaidgen.avif",
@@ -2167,19 +1587,9 @@
       "sha256": "2e3b119ab6a360e2435997ed050911442f525d60903ec927f4bcc6e0f5a1a2be"
     },
     {
-      "path": "media/backgrounds/images/Events/utamaidgen.webp",
-      "bytes": 129562,
-      "sha256": "038d9ab0523935b0ce4e660c033b2373bdb8fc25bc283ba25c6cdd6401df6b55"
-    },
-    {
       "path": "media/backgrounds/images/Events/wakanaseizehim1.avif",
       "bytes": 98092,
       "sha256": "1dee4f2582100a3bbe091e4bc0ee9755d2fc88a55c39664dc47216eba78df98f"
-    },
-    {
-      "path": "media/backgrounds/images/Events/wakanaseizehim1.webp",
-      "bytes": 339704,
-      "sha256": "9aacb25c3fbf218d6401c2244c2dd2e5e22ec39e77207604b136d439301c329b"
     },
     {
       "path": "media/backgrounds/images/Events/wemadeit6.avif",
@@ -2187,19 +1597,9 @@
       "sha256": "00e3cb1804dfa2af6ce47e075780fbf96c68aad919e04ec6093e97ef50e80019"
     },
     {
-      "path": "media/backgrounds/images/Events/wemadeit6.webp",
-      "bytes": 344582,
-      "sha256": "998bf8aef89dfb32d0735b452a024eb3ef3a0f5fbde335a6bf8903127348f29e"
-    },
-    {
       "path": "media/backgrounds/images/Events/whensummerends1.avif",
       "bytes": 51433,
       "sha256": "8682fb7b17384a045fd033f31396eae6729edcb3bb6e67ed0214883830166847"
-    },
-    {
-      "path": "media/backgrounds/images/Events/whensummerends1.webp",
-      "bytes": 217394,
-      "sha256": "6961336f2661ecc8d2d2ebf148657d1d41512e917e8e0adaae06e57049d741d4"
     },
     {
       "path": "media/backgrounds/images/Events/yasuseesinthedark9.avif",
@@ -2207,19 +1607,9 @@
       "sha256": "45c613f3d318a83b50910aa38f1292f31ea8b10529575f7b662fbf4ba1f6e7e3"
     },
     {
-      "path": "media/backgrounds/images/Events/yasuseesinthedark9.webp",
-      "bytes": 146192,
-      "sha256": "373edd8e7a2e314f9201176912fe7d9f07fd872025538e68f33d48cf9a439c55"
-    },
-    {
       "path": "media/backgrounds/images/Events/yasuwhite8.avif",
       "bytes": 182977,
       "sha256": "ab8068b9a868eae8e4401bf14402f95c4f54e8cb975d77a3bc5db04a8a48ad20"
-    },
-    {
-      "path": "media/backgrounds/images/Events/yasuwhite8.webp",
-      "bytes": 380242,
-      "sha256": "9ac93b4b54ef543e68742b3d6a152102c8495ff299dbdc0e8f334d1971f9b49e"
     },
     {
       "path": "media/backgrounds/images/Events/yukiyumibar1.avif",
@@ -2227,19 +1617,9 @@
       "sha256": "bcea05f718ace94bf34280ecc0b03f265ff9dd66809be393ccb737d38a208de8"
     },
     {
-      "path": "media/backgrounds/images/Events/yukiyumibar1.webp",
-      "bytes": 403280,
-      "sha256": "783728f55c287d212d376f6b9e9f9bc79639513e88c75cc4902d03a81396d938"
-    },
-    {
       "path": "media/backgrounds/images/Events/yumi2.avif",
       "bytes": 90024,
       "sha256": "5e61f99f1f43b8461fb7e45aa5216997e5747f261d4ff3dff2e481aa3d7216b7"
-    },
-    {
-      "path": "media/backgrounds/images/Events/yumi2.webp",
-      "bytes": 251266,
-      "sha256": "23fe3fbb44a705bb324b615b38e09bdb350d73b085804df994b73ec01fb1b065"
     },
     {
       "path": "media/backgrounds/images/Events/yuminodoka20.avif",
@@ -2247,19 +1627,9 @@
       "sha256": "8e1f980334373874bf4979e014e91496102af3ef77f974b715eb0d5b7e44aa13"
     },
     {
-      "path": "media/backgrounds/images/Events/yuminodoka20.webp",
-      "bytes": 222642,
-      "sha256": "236380afe2e2caef1002d12d3cdc3c08477f648d39ebac3fd38522e22d7a9afa"
-    },
-    {
       "path": "media/backgrounds/images/Misc/malvinstree.avif",
       "bytes": 285044,
       "sha256": "ac42eaf77067bd695eb09ce7362d24288a0e3b0a77757c96634eb0fff66e75ef"
-    },
-    {
-      "path": "media/backgrounds/images/Misc/malvinstree.png",
-      "bytes": 1305334,
-      "sha256": "e506a38a346dd4f3311ab35df64720d1a597d6f3f7e110f3ce96815317b91c40"
     },
     {
       "path": "media/backgrounds/images/bedroom_day1.avif",
@@ -2267,19 +1637,9 @@
       "sha256": "a383c13354838fadcc218a34db290896bb7c798956067e82ed3d3634785dc565"
     },
     {
-      "path": "media/backgrounds/images/bedroom_day1.jpg",
-      "bytes": 235660,
-      "sha256": "1d0322ef1dc6aa94bc3ba708977ab108c3e7a97fd46381080fddaeb16120a289"
-    },
-    {
       "path": "media/backgrounds/images/subscribestar/amilusttwenty24.avif",
       "bytes": 78037,
       "sha256": "48d8edfe78ed0a4f34da6e8b137d70d3e76de347cc481b81c2687c7606f4b9cf"
-    },
-    {
-      "path": "media/backgrounds/images/subscribestar/amilusttwenty24.webp",
-      "bytes": 207140,
-      "sha256": "04072ee62020f35f440d040c2422e7457fe1667a0562d270b4245b94dcca866b"
     },
     {
       "path": "media/backgrounds/images/subscribestar/ayanesneaksin6.avif",
@@ -2287,19 +1647,9 @@
       "sha256": "afbeab8540940f36013e45aa3c99f3a5318ace63ad069ed1eee0b6591bbc9580"
     },
     {
-      "path": "media/backgrounds/images/subscribestar/ayanesneaksin6.webp",
-      "bytes": 130558,
-      "sha256": "17890fe99c842bbc98e1af4c78c411ec7474892a1c0a3a0811a6d1d6b0151af6"
-    },
-    {
       "path": "media/backgrounds/images/subscribestar/chikavirgin6.avif",
       "bytes": 76430,
       "sha256": "d63e2b04dab88600499767e8f03d78b52bc2f8bf2c60baecef30c2c736022636"
-    },
-    {
-      "path": "media/backgrounds/images/subscribestar/chikavirgin6.webp",
-      "bytes": 220382,
-      "sha256": "023f8f478a7e48e06ac81a5d82b37f305c682ec300bdab897a480d2596ca11b2"
     },
     {
       "path": "sample-spectrum.js",
